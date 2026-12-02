@@ -93,10 +93,10 @@ The repo `iamsachin190/mytho-avinya-uploads` holds:
    Verify each with `curl -sSI <url>`: 200 and the right size. Wait a minute and retry if 404.
 2. `inspect_zapier_actions` for YouTubeV4CLIAPI (enable `upload_video` with `enable_zapier_action` if it is missing),
    then `execute_zapier_write_action` with tool_name `youtube_upload_video`, params: title, description, video (raw
-   mp4 URL), thumbnail (raw png URL), privacy_status "public", tags (list), category_id "27" (Education),
+   mp4 URL), privacy_status "public", tags (list), category_id "27" (Education),
    made_for_kids false, default_language "hi", default_audio_language "hi", embeddable true, notify_subscribers true,
    license "youtube".
-3. If the thumbnail is rejected, retry once without it and say so in the report.
+3. THUMBNAIL: the channel is not yet verified for custom thumbnails, so leave the `thumbnail` param OUT (YouTube rejects it with "doesn't have permissions to upload and set custom video thumbnails" AFTER the video is already uploaded, so a retry would post a duplicate). Still make the thumbnail, push it to `media`, and give its raw link in the report so Sachin can set it in YouTube Studio. If an upload ever returns an error, NEVER retry it: report it, because the video may already be live. Sachin can tell you once the channel is verified (YouTube Studio > Settings > Channel > Feature eligibility); then add the param back.
 4. The result's `id` gives https://www.youtube.com/watch?v=<id>.
 5. Append {date, topic, festival_or_trending, title, youtube_id} to `log/uploads.json` on `kit` and push.
 
