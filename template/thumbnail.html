@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Deva;font-weight:100 900;src:url(fonts/NotoSansDevanagari.ttf)}
+html,body{margin:0;background:#000}
+.t{position:relative;width:1280px;height:720px;overflow:hidden;font-family:Deva,sans-serif}
+.t img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,4,20,.9) 0%,rgba(8,4,20,.6) 48%,rgba(8,4,20,0) 76%)}
+.txt{position:absolute;left:56px;top:64px;width:720px;display:flex;flex-direction:column;gap:16px}
+.k{align-self:flex-start;background:#FFD43B;color:#1A0E06;font-weight:800;font-size:34px;padding:4px 20px 10px;border-radius:10px}
+.h{color:#fff;font-weight:900;font-size:94px;line-height:1.14;text-shadow:0 6px 0 #000,0 0 24px rgba(0,0,0,.8);-webkit-text-stroke:3px #000;paint-order:stroke fill}
+.h b{color:#FFC233}
+.brand{position:absolute;right:28px;bottom:22px;color:#FFD98A;font:700 26px Deva,sans-serif;letter-spacing:2px;text-shadow:0 2px 6px #000}
+</style></head><body>
+<div class="t"><img id="bg" src="review/thumb_bg.jpg" alt=""><div class="shade"></div>
+<div class="txt"><div class="k" id="kicker"></div><div class="h" id="headline"></div></div>
+<div class="brand">MYTHO AVINYA</div></div>
+<script>
+// Open as thumbnail.html?k=<kicker>&h=<headline> (URL-encoded). In the headline, wrap the gold word as [[word]].
+const q = new URLSearchParams(location.search);
+document.getElementById('kicker').textContent = q.get('k') || '';
+const h = document.getElementById('headline');
+(q.get('h') || '').split(/(\[\[.*?\]\])/).forEach((part) => {
+  if (part.startsWith('[[')) { const b = document.createElement('b'); b.textContent = part.slice(2, -2); h.appendChild(b); }
+  else h.appendChild(document.createTextNode(part));
+});
+</script></body></html>

@@ -1,0 +1,72 @@
+{
+  "title": "The One Mistake That Burned Lanka",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.3,
+  "music": "tension",
+  "sources": [
+    "Valmiki Ramayana, Sundara Kanda (valmikiramayan.net): Hanuman leaps the ocean to Lanka (sargas 1-2)",
+    "Sundara Kanda 35-36: Hanuman meets Sita in the Ashoka grove and gives her Rama's signet ring",
+    "Sundara Kanda 41-42: Hanuman destroys the Ashoka grove (pramadavana)",
+    "Sundara Kanda 48: Indrajit, Ravana's son, binds Hanuman with the Brahmastra and he is taken to Ravana's court",
+    "Sundara Kanda 52: Vibhishana tells Ravana that an envoy must not be killed",
+    "Sundara Kanda 53: Hanuman's tail is wrapped in cloth soaked in oil and set alight; he shrinks to slip his bonds",
+    "Sundara Kanda 54: Hanuman leaps from mansion to mansion and burns Lanka; he quenches his tail in the ocean",
+    "Sundara Kanda 55-57: Hanuman learns Sita is unharmed by the fire and flies back to report to Rama"
+  ],
+  "lines": [
+    {
+      "text": "Rahvuhna made one mistake that cost him his entire golden city.",
+      "caps": "One *mistake | cost him his | entire *golden city",
+      "gap": 0.35
+    },
+    {
+      "text": "Hunoomaan had leapt across the ocean, all the way to Lunka,",
+      "caps": "*Hanuman | leapt across the *ocean | all the way to *Lanka"
+    },
+    {
+      "text": "to find Seeta and give her Raama's ring.",
+      "caps": "to find *Sita | give her Rama's *ring"
+    },
+    {
+      "text": "But on his way out, he tore apart Rahvuhna's garden,",
+      "caps": "On his way *out | he *tore apart | Ravana's *garden"
+    },
+    {
+      "text": "so Rahvuhna's son captured him and dragged him to court.",
+      "caps": "Ravana's *son | *captured him | dragged him to *court"
+    },
+    {
+      "text": "Rahvuhna wanted him dead, but you can't kill a messenger,",
+      "caps": "Ravana wanted him *dead | you *can't kill | a *messenger"
+    },
+    {
+      "text": "so he had his tail wrapped in oiled cloth and set on fire.",
+      "caps": "his *tail | wrapped in *oiled cloth | set on *fire"
+    },
+    {
+      "text": "Big mistake.",
+      "caps": "Big *mistake.",
+      "gap": 0.45
+    },
+    {
+      "text": "Hunoomaan shrank, slipped free, and leapt from roof to roof,",
+      "caps": "Hanuman *shrank | slipped *free | from roof to *roof"
+    },
+    {
+      "text": "turning the city of gold into a sea of flames.",
+      "caps": "the city of *gold | a sea of *flames",
+      "gap": 0.45
+    },
+    {
+      "text": "Then he cooled his tail in the ocean and flew home to Raama,",
+      "caps": "he *cooled his tail | in the *ocean | flew home to *Rama"
+    },
+    {
+      "text": "because he'd found Seeta, and she was untouched by the fire.",
+      "caps": "he'd found *Sita | *untouched | by the *fire"
+    }
+  ]
+}
